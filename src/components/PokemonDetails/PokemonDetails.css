@@ -1,0 +1,228 @@
+.pokemon-details {
+  min-height: calc(100vh - 200px);
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  padding: 40px 20px;
+}
+
+.pokemon-details__container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pokemon-details__back-button {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.pokemon-details__back-button:hover {
+  background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-details__content {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border: 3px solid #e5e7eb;
+}
+
+.pokemon-details__header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.pokemon-details__image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+  border-radius: 20px;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.pokemon-details__image-container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+  animation: shine 4s infinite;
+}
+
+.pokemon-details__image {
+  max-width: 250px;
+  max-height: 250px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+  z-index: 1;
+  position: relative;
+}
+
+.pokemon-details__basic-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pokemon-details__title-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pokemon-details__name {
+  font-size: 48px;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-details__id {
+  font-size: 24px;
+  font-weight: 600;
+  color: #6b7280;
+  background-color: #f3f4f6;
+  padding: 8px 16px;
+  border-radius: 16px;
+}
+
+.pokemon-details__info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.pokemon-details__physical-info,
+.pokemon-details__abilities {
+  background-color: #f8fafc;
+  border-radius: 16px;
+  padding: 24px;
+  border: 2px solid #e5e7eb;
+}
+
+.pokemon-details__section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.pokemon-details__physical-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pokemon-details__physical-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pokemon-details__physical-stat:last-child {
+  border-bottom: none;
+}
+
+.pokemon-details__physical-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.pokemon-details__physical-value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.pokemon-details__abilities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pokemon-details__ability {
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  color: #ffffff;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.pokemon-details__ability:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-details__ability_hidden {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+@keyframes shine {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+@media (max-width: 768px) {
+  .pokemon-details {
+    padding: 20px 10px;
+  }
+  
+  .pokemon-details__content {
+    padding: 20px;
+  }
+  
+  .pokemon-details__header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .pokemon-details__image {
+    max-width: 200px;
+    max-height: 200px;
+  }
+  
+  .pokemon-details__name {
+    font-size: 32px;
+  }
+  
+  .pokemon-details__id {
+    font-size: 18px;
+  }
+  
+  .pokemon-details__info-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .pokemon-details__physical-info,
+  .pokemon-details__abilities {
+    padding: 20px;
+  }
+}
