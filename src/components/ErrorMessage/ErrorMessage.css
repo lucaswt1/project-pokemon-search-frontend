@@ -1,0 +1,76 @@
+.error-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.error-message__container {
+  background-color: #fef2f2;
+  border: 2px solid #fecaca;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.error-message__icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.error-message__title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #dc2626;
+  margin: 0 0 16px 0;
+}
+
+.error-message__text {
+  font-size: 16px;
+  color: #7f1d1d;
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+}
+
+.error-message__button {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.error-message__button:hover {
+  background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.error-message__button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .error-message__container {
+    padding: 30px 20px;
+  }
+  
+  .error-message__icon {
+    font-size: 40px;
+  }
+  
+  .error-message__title {
+    font-size: 20px;
+  }
+  
+  .error-message__text {
+    font-size: 14px;
+  }
+}
